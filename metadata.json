@@ -1,0 +1,5 @@
+{
+  "name": "Project Ghost - Cinematic Experience",
+  "description": "A scroll-driven 3D cinematic showcase for the Koenigsegg hypercar, powered by React Three Fiber and Gemini AI.",
+  "requestFramePermissions": []
+}
